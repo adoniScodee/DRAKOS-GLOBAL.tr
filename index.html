@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drakos Software — Yaratıcı Çözümler</title>
+  <meta name="description" content="Drakos Software - Mor-Mavimsi 3B ejderha temalı modern web çözümleri.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <a class="brand" href="#" data-i18n="brand">
+        <img src="assets/logo.svg" alt="Drakos Logo" class="logo">
+        <span class="brand-text">Drakos Software</span>
+      </a>
+      <nav class="nav">
+        <select id="langSelect" aria-label="Dil seçimi">
+          <option value="tr">Türkçe</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="ar">العربية</option>
+        </select>
+        <a href="about.html" class="nav-link" data-i18n="about">Hakkımızda</a>
+        <a href="#contact" class="nav-link" data-i18n="contact">İletişim</a>
+        <a class="btn-primary" id="cta" href="#services" data-i18n="cta">Hizmetlerimiz</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <h1 class="hero-title" data-i18n="hero.title">Mor-Mavimsi 3B Ejderha Temalı Web Çözümleri</h1>
+        <p class="hero-desc" data-i18n="hero.desc">Profesyonel web tasarım, marka kimliği ve performans odaklı geliştirme. Müşteri kazanımı ve dönüşüm için optimize edilmiştir.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn" data-i18n="hero.contact">Hemen İletişime Geç</a>
+          <a href="https://wa.me/5011645967" class="btn-outline" target="_blank">WhatsApp: 501-164-59-67</a>
+        </div>
+        <ul class="features-list">
+          <li data-i18n="features.1">Çok dilli destek (4+ dil)</li>
+          <li data-i18n="features.2">SEO ve performans odaklı</li>
+          <li data-i18n="features.3">Güçlü marka görselleri</li>
+        </ul>
+      </div>
+
+      <div class="hero-right" aria-hidden="false">
+        <!-- 3D-like dragon emblem: layered SVG with CSS 3D rotation -->
+        <div class="dragon-scene" id="dragonScene" role="img" aria-label="Drakos ejderha sembolü">
+          <div class="dragon-card">
+            <!-- layered SVG shapes for depth -->
+            <svg class="dragon-layer layer-back" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                  <stop offset="0" stop-color="#2b026e"/>
+                  <stop offset="1" stop-color="#5b3bd6"/>
+                </linearGradient>
+              </defs>
+              <path fill="url(#g1)" d="M100 10 C130 10 170 30 170 70 C170 110 130 140 100 150 C70 140 30 110 30 70 C30 30 70 10 100 10 Z" />
+            </svg>
+
+            <svg class="dragon-layer layer-mid" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g2" x1="0" x2="1">
+                  <stop offset="0" stop-color="#6b3bd8"/>
+                  <stop offset="1" stop-color="#9b70ff"/>
+                </linearGradient>
+              </defs>
+              <path fill="url(#g2)" d="M100 30 C125 30 155 50 155 80 C155 110 125 135 100 140 C75 135 45 110 45 80 C45 50 75 30 100 30 Z" />
+            </svg>
+
+            <svg class="dragon-layer layer-front" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g3" x1="0" x2="1">
+                  <stop offset="0" stop-color="#a86aff"/>
+                  <stop offset="1" stop-color="#ff8bd6"/>
+                </linearGradient>
+              </defs>
+              <!-- stylized head/wing -->
+              <path fill="url(#g3)" d="M120 60 C140 70 150 90 140 110 C130 130 110 140 95 135 C80 130 65 115 70 98 C75 80 95 67 120 60 Z" />
+              <path fill="rgba(255,255,255,0.06)" d="M88 90 C92 100 104 108 118 105" />
+            </svg>
+
+            <div class="glow"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2 data-i18n="services.title">Hizmetlerimiz</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="services.web">Web Geliştirme</h3>
+            <p data-i18n="services.web.desc">Modern, hızlı ve bakım kolaylığı yüksek web uygulamaları.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="services.design">UI / Marka Tasarımı</h3>
+            <p data-i18n="services.design.desc">Markanıza özel görsel kimlik, logo ve 3B semboller.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="services.seo">SEO & Pazarlama</h3>
+            <p data-i18n="services.seo.desc">Müşteri kazanımına odaklı SEO ve kampanya desteği.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 data-i18n="contact.title">İletişim</h2>
+        <p data-i18n="contact.desc">Projeni konuşalım — kısa bir form doldur veya doğrudan WhatsApp gönder.</p>
+
+        <form id="contactForm" class="contact-form" action="#" method="POST" novalidate>
+          <label for="name" data-i18n="form.name">Adınız</label>
+          <input id="name" name="name" required>
+
+          <label for="email" data-i18n="form.email">E-posta</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="message" data-i18n="form.message">Mesaj</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary" data-i18n="form.send">Gönder</button>
+            <a class="btn-outline" href="https://wa.me/5011645967" target="_blank">WhatsApp</a>
+          </div>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Drakos Software — <span data-i18n="footer.rights">Tüm hakları saklıdır.</span></p>
+        <p class="small">Bu proje demo amaçlı hazırlanmıştır. GitHub Pages'da yayımlamaya uygundur.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

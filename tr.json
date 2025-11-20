@@ -1,0 +1,42 @@
+{
+  "dir": "ltr",
+  "brand": {
+    "name": "Drakos Software"
+  },
+  "about": "Hakkımızda",
+  "contact": {
+    "title": "İletişim",
+    "desc": "Projeni konuşalım — kısa bir form doldur veya doğrudan WhatsApp gönder."
+  },
+  "cta": "Hizmetlerimiz",
+  "hero": {
+    "title": "Mor-Mavimsi 3B Ejderha Temalı Web Çözümleri",
+    "desc": "Profesyonel web tasarım, marka kimliği ve performans odaklı geliştirme."
+  },
+  "features": {
+    "1": "Çok dilli destek (4+ dil)",
+    "2": "SEO ve performans odaklı",
+    "3": "Güçlü marka görselleri"
+  },
+  "services": {
+    "title": "Hizmetlerimiz",
+    "web": {
+      "desc": "Modern, hızlı ve bakım kolaylığı yüksek web uygulamaları."
+    },
+    "design": {
+      "desc": "Markanıza özel görsel kimlik, logo ve 3B semboller."
+    },
+    "seo": {
+      "desc": "Müşteri kazanımına odaklı SEO ve kampanya desteği."
+    }
+  },
+  "form": {
+    "name": "Adınız",
+    "email": "E-posta",
+    "message": "Mesaj",
+    "send": "Gönder"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır."
+  }
+}

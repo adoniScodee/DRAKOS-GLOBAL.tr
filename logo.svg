@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Drakos logo">
+  <defs>
+    <linearGradient id="lg" x1="0" x2="1">
+      <stop offset="0" stop-color="#3a0fbf"/>
+      <stop offset="1" stop-color="#8b5bff"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#lg)" />
+  <path d="M60 28 C80 36 88 56 76 72 C64 88 46 92 38 82 C30 72 42 58 52 54 C62 50 72 44 60 28 Z" fill="#fff" opacity="0.92"/>
+</svg>

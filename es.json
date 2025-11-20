@@ -1,0 +1,42 @@
+{
+  "dir": "ltr",
+  "brand": {
+    "name": "Drakos Software"
+  },
+  "about": "Acerca de",
+  "contact": {
+    "title": "Contacto",
+    "desc": "Hablemos de tu proyecto — completa el formulario o envía un WhatsApp."
+  },
+  "cta": "Servicios",
+  "hero": {
+    "title": "Soluciones web 3D dragón morado-azul",
+    "desc": "Diseño web profesional, identidad de marca y desarrollo orientado al rendimiento."
+  },
+  "features": {
+    "1": "Soporte multilingüe (4+ idiomas)",
+    "2": "Enfoque en SEO y rendimiento",
+    "3": "Visuales de marca potentes"
+  },
+  "services": {
+    "title": "Servicios",
+    "web": {
+      "desc": "Aplicaciones web modernas, rápidas y fáciles de mantener."
+    },
+    "design": {
+      "desc": "Identidad visual, logos y emblemas 3D."
+    },
+    "seo": {
+      "desc": "SEO centrado en adquisición de clientes y campañas."
+    }
+  },
+  "form": {
+    "name": "Tu nombre",
+    "email": "Correo",
+    "message": "Mensaje",
+    "send": "Enviar"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}

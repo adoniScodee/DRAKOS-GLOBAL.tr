@@ -1,0 +1,83 @@
+/* Drakos Software — purple/blue 3D themed responsive styles */
+:root{
+  --bg: linear-gradient(180deg,#0b021a 0%, #1a0633 50%, #0e2348 100%);
+  --card: rgba(255,255,255,0.03);
+  --muted: #cfcfe3;
+  --accent1: #7b5bdc;
+  --accent2: #5b9bff;
+  --accent3: #a86aff;
+  --glass: rgba(255,255,255,0.04);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: dark;
+  color:var(--muted);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);-webkit-font-smoothing:antialiased;}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.logo{width:46px;height:46px}
+.brand-text{font-weight:800;font-size:18px;letter-spacing:0.6px}
+
+.nav{display:flex;align-items:center;gap:12px}
+.nav-link{color:var(--muted);text-decoration:none;font-weight:600}
+.btn{padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--muted);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent3));color:white;padding:10px 14px;border-radius:12px;border:none}
+.btn-outline{border:1px solid rgba(255,255,255,0.08);padding:9px 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+
+/* Hero */
+.hero{display:flex;gap:30px;align-items:center;padding:40px 0}
+.hero-left{flex:1}
+.hero-title{font-size:32px;margin:0 0 12px;color:white;line-height:1.05}
+.hero-desc{margin:0 0 18px;color:rgba(255,255,255,0.8)}
+.features-list{display:flex;gap:12px;list-style:none;padding:0;margin-top:18px}
+.features-list li{background:var(--glass);padding:8px 12px;border-radius:10px}
+
+/* Hero right — 3D emblem */
+.hero-right{width:420px;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.dragon-scene{width:320px;height:320px;display:flex;align-items:center;justify-content:center}
+.dragon-card{
+  width:260px;height:260px;border-radius:28px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  position:relative;transform-style:preserve-3d;transition:transform 0.6s cubic-bezier(.2,.9,.2,1);
+  display:flex;align-items:center;justify-content:center;
+}
+.dragon-card:hover{transform:rotateX(10deg) rotateY(-18deg) translateZ(6px)}
+.dragon-layer{position:absolute;width:80%;height:80%}
+.layer-back{transform:translateZ(-30px) scale(0.92)}
+.layer-mid{transform:translateZ(0px) scale(0.98)}
+.layer-front{transform:translateZ(30px) scale(1.02)}
+
+/* subtle glow */
+.glow{position:absolute;inset:0;border-radius:28px;box-shadow:0 30px 80px rgba(120,70,220,0.15), inset 0 0 40px rgba(200,130,255,0.06)}
+
+/* Sections */
+.section{padding:40px 0}
+.cards{display:flex;gap:14px}
+.card{flex:1;background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,0.45)}
+
+/* Contact form */
+.contact-form{display:flex;flex-direction:column;gap:10px;max-width:640px}
+input,textarea,select{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted)}
+.form-actions{display:flex;gap:10px;align-items:center}
+.form-note{color:rgba(255,255,255,0.7);font-size:14px}
+
+/* Footer */
+.site-footer{padding:28px 0;border-top:1px solid rgba(255,255,255,0.02);color:rgba(255,255,255,0.6);text-align:center}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{flex-direction:column-reverse}
+  .hero-right{width:100%}
+  .dragon-card{width:220px;height:220px}
+  .hero-title{font-size:26px}
+}
+@media (max-width:520px){
+  .nav{gap:6px}
+  .brand-text{display:none}
+  .features-list{flex-direction:column}
+}

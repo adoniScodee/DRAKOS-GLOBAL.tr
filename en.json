@@ -1,0 +1,42 @@
+{
+  "dir": "ltr",
+  "brand": {
+    "name": "Drakos Software"
+  },
+  "about": "About",
+  "contact": {
+    "title": "Contact",
+    "desc": "Let's talk about your project — fill the short form or send a WhatsApp message."
+  },
+  "cta": "Our Services",
+  "hero": {
+    "title": "Purple-Blue 3D Dragon Web Solutions",
+    "desc": "Professional web design, brand identity and performance-first development."
+  },
+  "features": {
+    "1": "Multilingual support (4+ languages)",
+    "2": "SEO & performance focused",
+    "3": "Strong brand visuals"
+  },
+  "services": {
+    "title": "Services",
+    "web": {
+      "desc": "Modern, fast and maintainable web applications."
+    },
+    "design": {
+      "desc": "Brand visuals, logos and 3D emblems."
+    },
+    "seo": {
+      "desc": "Customer-acquisition focused SEO and campaigns."
+    }
+  },
+  "form": {
+    "name": "Your name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
